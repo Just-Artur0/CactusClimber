@@ -806,6 +806,7 @@ def game(difficulty="easy"):
             #go back
             keys = key.get_pressed()
             if keys[K_a] or keys[K_LEFT]:
+                freeze_music.stop()
                 save_data()
                 vid_preview("end")
                 from menu_scripts.menus import mainmenu
