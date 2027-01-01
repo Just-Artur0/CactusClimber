@@ -6,7 +6,7 @@ from assets import end_1_image, end_2_image, end_3_image, end_4_image, end_5_ima
 from assets import end_13_image, end_14_image, end_15_image, end_16_image, end_17_image, end_18_image, end_19_image, birddeath_1_image, birddeath_2_image, birddeath_3_image
 from assets import birddeath_4_image, birddeath_5_image, birddeath_6_image, birddeath_7_image, birddeath_8_image, birddeath_9_image, birddeath_10_image, birddeath_11_image
 from assets import fireballdeath_1_image, fireballdeath_2_image, fireballdeath_3_image, fireballdeath_4_image, fireballdeath_5_image, fireballdeath_6_image, fireballdeath_7_image
-from assets import fireballdeath_8_image, fireballdeath_9_image, fireballdeath_10_image, fireballdeath_11_image, fireballdeath_12_image, catch_on_fire_image, get_hit_image, achievement_sound
+from assets import fireballdeath_8_image, fireballdeath_9_image, fireballdeath_10_image, fireballdeath_11_image, fireballdeath_12_image, catch_on_fire_image, get_hit_image, achievement_sound, maintheme
 
 from data.data import save_data, data_achievements, data_options
 from sys import exit
@@ -150,4 +150,6 @@ def vid_preview(video="begin"):
             #Wait for the duration and go to the next frame
             if now - start_time >= duration:
                 running = False
+
+    maintheme.stop()
     save_data()
